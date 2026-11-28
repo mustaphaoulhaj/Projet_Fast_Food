@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_proportions",
+  "source_file": "Code SAS.sas",
+  "source_blob_sha": "b4a951f51bc52381d0f2e2a51fe79ad9ff7f1893",
+  "source_commit": "462b8669c34a1a85c1d9c59fa7275a4f130cc732",
+  "notes": "Their PROC FREQ one-way tables and binomial proportion tests (Sexe, Coupon_réduction) run unmodified on final_sample. PROC IMPORT of Fast_food.xlsx replaced by a datalines copy of its first 60 rows."
+}

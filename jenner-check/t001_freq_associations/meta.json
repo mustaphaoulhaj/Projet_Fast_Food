@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_associations",
+  "source_file": "Code SAS.sas",
+  "source_blob_sha": "b4a951f51bc52381d0f2e2a51fe79ad9ff7f1893",
+  "source_commit": "462b8669c34a1a85c1d9c59fa7275a4f130cc732",
+  "notes": "Their PROC FREQ association tests (list chisq) between Sexe, Statut_Professionel, Consom_Fast_Food and Mode_Consom, run unmodified on final_sample. PROC IMPORT of Fast_food.xlsx replaced by a datalines copy of its first 60 rows."
+}
