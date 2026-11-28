@@ -1,0 +1,89 @@
+                                                   The Jenner System             08:35 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                       Consom_Fast_Food    Frequency    Percent     Frequency      Percent
+                       -------------------------------------------------------------------------
+                       Non                         4      6.67            4         6.67
+                       oui                        56     93.33           60       100.00
+                                                   The Jenner System             08:35 Saturday, November 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                       Cumulative    Cumulative
+                      Davantage_Fast_Food    Frequency    Percent     Frequency      Percent
+                      ----------------------------------------------------------------------------
+                      Gout                           4      7.14            4         7.14
+                      Propreté                      15     26.79           19        33.93
+                      Qualité                       23     41.07           42        75.00
+                      Service                       14     25.00           56       100.00
+
+                                                 Frequency Missing = 4
+                                                   The Jenner System             08:35 Saturday, November 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                           Sexe        Frequency    Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           Féminin            34     56.67           34        56.67
+                           Masculin           26     43.33           60       100.00
+
+                                                  Binomial Proportion
+                                                    Sexe = Masculin
+
+                                      Proportion                           0.4333
+                                      ASE                                  0.0640
+                                      95% Lower Conf Limit                 0.3079
+                                      95% Upper Conf Limit                 0.5587
+
+                                                   Exact Conf Limits
+
+                                      95% Lower Conf Limit                 0.3059
+                                      95% Upper Conf Limit                 0.5676
+
+                                              Test of H0: Proportion = 0.5
+
+                                      ASE under H0                         0.0645
+                                      Z                                   -1.0328
+                                      One-sided Pr < Z                     0.1508
+                                      Two-sided Pr > |Z|                   0.3017
+
+                                                    Sample Size = 60
+
+                                                   The Jenner System             08:35 Saturday, November 28, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                                      Cumulative    Cumulative
+                       Coupon_réduction     Frequency    Percent     Frequency      Percent
+                       --------------------------------------------------------------------------
+                       Non                         22     38.60           22        38.60
+                       oui                         35     61.40           57       100.00
+
+                                                 Frequency Missing = 3
+
+                                                  Binomial Proportion
+                                                Coupon_réduction = oui
+
+                                      Proportion                           0.6140
+                                      ASE                                  0.0645
+                                      95% Lower Conf Limit                 0.4877
+                                      95% Upper Conf Limit                 0.7404
+
+                                                   Exact Conf Limits
+
+                                      95% Lower Conf Limit                 0.4757
+                                      95% Upper Conf Limit                 0.7400
+
+                                              Test of H0: Proportion = 0.5
+
+                                      ASE under H0                         0.0662
+                                      Z                                    1.7219
+                                      One-sided Pr > Z                     0.0425
+                                      Two-sided Pr > |Z|                   0.0851
+
+                                               Effective Sample Size = 57
+                                                 Frequency Missing = 3
+

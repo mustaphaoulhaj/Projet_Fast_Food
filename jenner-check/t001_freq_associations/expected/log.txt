@@ -1,0 +1,71 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Échantillon réduit des 60 premières lignes de Fast_food.xlsx (même colonnes que l'import de l'auteur),
+5             fourni en datalines à la place de PROC IMPORT. */
+6          data initial_sample;
+7            infile datalines dsd dlm='|' truncover;
+8            length Sexe $10 Groupe_Age $20 Age 8 Statut_Professionel $80 Région $40 Consom_Fast_Food $5
+9                   Rai_Cons $60 Rai_Non_Cons $60 Fréquence_Consom $30 Cuisine_Préférée $20 Dépense_repas $20
+10                  Coupon_réduction $5 Mode_Consom $15 Davantage_Fast_Food $20 Dépense 8;
+11           input Sexe Groupe_Age Age Statut_Professionel Région Consom_Fast_Food Rai_Cons Rai_Non_Cons
+12                 Fréquence_Consom Cuisine_Préférée Dépense_repas Coupon_réduction Mode_Consom
+13                 Davantage_Fast_Food Dépense;
+14         datalines;
+75         ;
+76         run;
+NOTE: DATA WORK.INITIAL_SAMPLE
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set WORK.INITIAL_SAMPLE has 60 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+77
+78         %let initial_obs = 143;
+79         %let final_obs = 143;
+80         %let num_bootstrap = %eval(&final_obs - &initial_obs);
+81
+82         data final_sample;
+83           set initial_sample;
+84         run;
+NOTE: DATA WORK.FINAL_SAMPLE
+
+
+NOTE: There were 60 observations read from the data set WORK.INITIAL_SAMPLE.
+NOTE: The data set WORK.FINAL_SAMPLE has 60 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+85
+86         /* Etudier la liason entre les variables */
+87
+88         /*  Sexe x Consom_Fast_Food */
+89         PROC freq data=final_sample;
+90          table Sexe*Consom_Fast_Food / list chisq ;
+91         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+92
+93         /*  Statut_Professionel x Consom_Fast_Food */
+94         PROC freq data=final_sample;
+95          table Statut_Professionel*Consom_Fast_Food / list chisq ;
+96         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+97
+98         /*  Statut_Professionel x Mode_Consom */
+99         PROC freq data=final_sample;
+100         table Statut_Professionel*Mode_Consom / list chisq ;
+101        RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+102
+103        /*  Sexe x Mode_Consom */
+104        PROC freq data=final_sample;
+105         table Sexe*Mode_Consom / list chisq ;
+106        RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

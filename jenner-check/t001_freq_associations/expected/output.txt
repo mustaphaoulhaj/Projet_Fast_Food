@@ -1,0 +1,240 @@
+                                                   The Jenner System             08:35 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                           Table of Sexe by Consom_Fast_Food
+
+                                          Sexe      Consom_Fast_Food
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Non     |oui     |  Total
+                                          ---------+--------+--------+
+                                          Féminin  |      3 |     31 |     34
+                                                   |   5.00 |  51.67 |  56.67
+                                                   |   8.82 |  91.18 |
+                                                   |  75.00 |  55.36 |
+                                          ---------+--------+--------+
+                                          Masculin |      1 |     25 |     26
+                                                   |   1.67 |  41.67 |  43.33
+                                                   |   3.85 |  96.15 |
+                                                   |  25.00 |  44.64 |
+                                          ---------+--------+--------+
+                                          Total           4       56       60
+                                                       6.67    93.33   100.00
+
+                                    Statistics for Table of Sexe by Consom_Fast_Food
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      0.5866    0.4437
+                                 Likelihood Ratio Chi-Square    1      0.6207    0.4308
+                                 Continuity Adj. Chi-Square     1      0.0594    0.8075
+                                 Mantel-Haenszel Chi-Square     1      0.5768    0.4476
+                                 Phi Coefficient                       0.0989
+                                 Contingency Coefficient               0.0984
+                                 Cramer's V                            0.0989
+
+            WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                            3
+                                 Left-sided Pr <= F                             0.9049
+                                 Right-sided Pr >= F                            0.4142
+
+                                 Table Probability (P)                          0.3191
+                                 Two-sided Pr <= P                              0.6261
+
+                                                    Sample Size = 60
+
+                                                   The Jenner System             08:35 Saturday, November 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                    Table of Statut_Professionel by Consom_Fast_Food
+
+                Statut_Professionel                                            Consom_Fast_Food
+
+                Frequency                                                     |
+                Percent                                                       |
+                Row Pct                                                       |
+                Col Pct                                                       |Non     |oui     |  Total
+                --------------------------------------------------------------+--------+--------+
+                Agriculture                                                   |      0 |      5 |      5
+                                                                              |   0.00 |   8.33 |   8.33
+                                                                              |   0.00 | 100.00 |
+                                                                              |   0.00 |   8.93 |
+                --------------------------------------------------------------+--------+--------+
+                Artisans,Commerçants,Chefs d'entreprises                      |      0 |      2 |      2
+                                                                              |   0.00 |   3.33 |   3.33
+                                                                              |   0.00 | 100.00 |
+                                                                              |   0.00 |   3.57 |
+                --------------------------------------------------------------+--------+--------+
+                Autres                                                        |      2 |      4 |      6
+                                                                              |   3.33 |   6.67 |  10.00
+                                                                              |  33.33 |  66.67 |
+                                                                              |  50.00 |   7.14 |
+                --------------------------------------------------------------+--------+--------+
+                Cadres sup, professions intellectuelles                       |      0 |      3 |      3
+                                                                              |   0.00 |   5.00 |   5.00
+                                                                              |   0.00 | 100.00 |
+                                                                              |   0.00 |   5.36 |
+                --------------------------------------------------------------+--------+--------+
+                Employées                                                     |      2 |      6 |      8
+                                                                              |   3.33 |  10.00 |  13.33
+                                                                              |  25.00 |  75.00 |
+                                                                              |  50.00 |  10.71 |
+                --------------------------------------------------------------+--------+--------+
+                Professions intermédiares                                     |      0 |      4 |      4
+                                                                              |   0.00 |   6.67 |   6.67
+                                                                              |   0.00 | 100.00 |
+                                                                              |   0.00 |   7.14 |
+                --------------------------------------------------------------+--------+--------+
+                Retraités                                                     |      0 |      3 |      3
+                                                                              |   0.00 |   5.00 |   5.00
+                                                                              |   0.00 | 100.00 |
+                                                                              |   0.00 |   5.36 |
+                --------------------------------------------------------------+--------+--------+
+                Sans activité professionnelle (Nonretraité, Étudiant et Élève)|      0 |     29 |     29
+                                                                              |   0.00 |  48.33 |  48.33
+                                                                              |   0.00 | 100.00 |
+                                                                              |   0.00 |  51.79 |
+                --------------------------------------------------------------+--------+--------+
+                Total                                                                4       56       60
+                                                                                  6.67    93.33   100.00
+
+                            Statistics for Table of Statut_Professionel by Consom_Fast_Food
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     7     14.4643    0.0435
+                                 Likelihood Ratio Chi-Square    7     12.7561    0.0783
+                                 Mantel-Haenszel Chi-Square     1      2.7024    0.1002
+                                 Phi Coefficient                       0.4910
+                                 Contingency Coefficient               0.4407
+                                 Cramer's V                            0.4910
+
+            WARNING: 81% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 60
+
+                                                   The Jenner System             08:35 Saturday, November 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                      Table of Statut_Professionel by Mode_Consom
+
+           Statut_Professionel                                            Mode_Consom
+
+           Frequency                                                     |
+           Percent                                                       |
+           Row Pct                                                       |
+           Col Pct                                                       |Emporter|Livraiso|Sur plac|  Total
+                                                                         |        |n       |e       |
+           --------------------------------------------------------------+--------+--------+--------+
+           Agriculture                                                   |      0 |      3 |      2 |      5
+                                                                         |   0.00 |   5.36 |   3.57 |   8.93
+                                                                         |   0.00 |  60.00 |  40.00 |
+                                                                         |   0.00 |  15.79 |   7.69 |
+           --------------------------------------------------------------+--------+--------+--------+
+           Artisans,Commerçants,Chefs d'entreprises                      |      0 |      0 |      2 |      2
+                                                                         |   0.00 |   0.00 |   3.57 |   3.57
+                                                                         |   0.00 |   0.00 | 100.00 |
+                                                                         |   0.00 |   0.00 |   7.69 |
+           --------------------------------------------------------------+--------+--------+--------+
+           Autres                                                        |      1 |      2 |      1 |      4
+                                                                         |   1.79 |   3.57 |   1.79 |   7.14
+                                                                         |  25.00 |  50.00 |  25.00 |
+                                                                         |   9.09 |  10.53 |   3.85 |
+           --------------------------------------------------------------+--------+--------+--------+
+           Cadres sup, professions intellectuelles                       |      1 |      1 |      1 |      3
+                                                                         |   1.79 |   1.79 |   1.79 |   5.36
+                                                                         |  33.33 |  33.33 |  33.33 |
+                                                                         |   9.09 |   5.26 |   3.85 |
+           --------------------------------------------------------------+--------+--------+--------+
+           Employées                                                     |      2 |      3 |      1 |      6
+                                                                         |   3.57 |   5.36 |   1.79 |  10.71
+                                                                         |  33.33 |  50.00 |  16.67 |
+                                                                         |  18.18 |  15.79 |   3.85 |
+           --------------------------------------------------------------+--------+--------+--------+
+           Professions intermédiares                                     |      1 |      1 |      2 |      4
+                                                                         |   1.79 |   1.79 |   3.57 |   7.14
+                                                                         |  25.00 |  25.00 |  50.00 |
+                                                                         |   9.09 |   5.26 |   7.69 |
+           --------------------------------------------------------------+--------+--------+--------+
+           Retraités                                                     |      1 |      1 |      1 |      3
+                                                                         |   1.79 |   1.79 |   1.79 |   5.36
+                                                                         |  33.33 |  33.33 |  33.33 |
+                                                                         |   9.09 |   5.26 |   3.85 |
+           --------------------------------------------------------------+--------+--------+--------+
+           Sans activité professionnelle (Nonretraité, Étudiant et Élève)|      5 |      8 |     16 |     29
+                                                                         |   8.93 |  14.29 |  28.57 |  51.79
+                                                                         |  17.24 |  27.59 |  55.17 |
+                                                                         |  45.45 |  42.11 |  61.54 |
+           --------------------------------------------------------------+--------+--------+--------+
+           Total                                                               11       19       26       56
+                                                                            19.64    33.93    46.43   100.00
+
+                                                 Frequency Missing = 4
+
+                               Statistics for Table of Statut_Professionel by Mode_Consom
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                    14      9.1332    0.8224
+                                 Likelihood Ratio Chi-Square   14     10.8753    0.6958
+                                 Mantel-Haenszel Chi-Square     1      0.0781    0.7799
+                                 Phi Coefficient                       0.4038
+                                 Contingency Coefficient               0.3745
+                                 Cramer's V                            0.2856
+
+            WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                               Effective Sample Size = 56
+                                                 Frequency Missing = 4
+
+                                                   The Jenner System             08:35 Saturday, November 28, 2026     4
+
+                                                   The FREQ Procedure
+
+                                              Table of Sexe by Mode_Consom
+
+                                      Sexe      Mode_Consom
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |Emporter|Livraiso|Sur plac|  Total
+                                               |        |n       |e       |
+                                      ---------+--------+--------+--------+
+                                      Féminin  |      5 |      9 |     17 |     31
+                                               |   8.93 |  16.07 |  30.36 |  55.36
+                                               |  16.13 |  29.03 |  54.84 |
+                                               |  45.45 |  47.37 |  65.38 |
+                                      ---------+--------+--------+--------+
+                                      Masculin |      6 |     10 |      9 |     25
+                                               |  10.71 |  17.86 |  16.07 |  44.64
+                                               |  24.00 |  40.00 |  36.00 |
+                                               |  54.55 |  52.63 |  34.62 |
+                                      ---------+--------+--------+--------+
+                                      Total          11       19       26       56
+                                                  19.64    33.93    46.43   100.00
+
+                                                 Frequency Missing = 4
+
+                                      Statistics for Table of Sexe by Mode_Consom
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2      1.9850    0.3706
+                                 Likelihood Ratio Chi-Square    2      2.0015    0.3676
+                                 Mantel-Haenszel Chi-Square     1      1.6464    0.1994
+                                 Phi Coefficient                       0.1883
+                                 Contingency Coefficient               0.1850
+                                 Cramer's V                            0.1883
+
+                                               Effective Sample Size = 56
+                                                 Frequency Missing = 4
+
